@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Cassie 👋
 
-<!--
-**cassierossall/cassierossall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business & Marketing Analytics student @ BCIT  
+Learning Python, SQL, Excel & Power BI  
 
-Here are some ideas to get you started:
+Former front-end developer (React, JS, CSS animations)  
+Now focused on analytics, dashboards & user behaviour  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in:
+• Customer insight & UX analytics  
+• Data-driven marketing  
+• Thoughtful tech companies (Notion-style energy)
+
+Currently building projects + rebuilding coding consistency ✨
