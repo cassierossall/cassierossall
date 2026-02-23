@@ -1,14 +1,15 @@
-Hi, I'm Cassie 👋
+Hi, I’m Cassie 👋
 
-Business & Marketing Analytics student @ BCIT  
-Learning Python, SQL, Excel & Power BI  
+Business & Marketing Analytics student at BCIT
+Learning Python, SQL, Excel & Power BI
 
-Former front-end developer (React, JS, CSS animations)  
-Now focused on analytics, dashboards & user behaviour  
+Former front-end developer turned analytics-focused builder – now exploring dashboards, user behaviour, and data-informed decision making.
 
-Interested in:
-• Customer insight & UX analytics  
-• Data-driven marketing  
+Curious about:
+• Customer insight & UX analytics
+• Data-driven marketing
 • Thoughtful tech companies (Notion-style energy)
 
-Currently building projects + rebuilding coding consistency ✨
+Some of my earlier CSS animation projects were featured in dev/design articles and resource collections, reaching 40K+ views.
+
+Currently building new projects and rebuilding coding consistency ✨
